@@ -1,4 +1,4 @@
-use Project_practice;
+
 
 drop database if exists Project_practice;
 create database Project_practice;
